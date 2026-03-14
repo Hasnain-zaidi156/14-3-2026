@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Part 1</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+
+    h1 {
+        color: #333;
+    }
+
+    p {
+        font-size: 18px;
+        color: #555;
+    }
+</style>
+
+<body>
+    <h3>What is DOM?</h3>
+    <p>The Document Object Model (DOM) is a structure or model that the browser converts an HTML page into an object
+        form.</p>
+    <p>Javascript uses (DOM) to access control HTML element on webpage.</p>
+    <p>
+    <h3>Example:</h3>Modify, add, remove element... (DOM) makes dynamic and iteractive of webpage.</p>
+    <h3>What is DOM tree structure?</h3>
+    Document
+    |
+    html
+    |
+    body
+    / \
+    h1 p
+    <h4>Parent</h4>
+    <p>div> (i,m a parent)</p>
+    <p>p> hello</p>
+    <p>/div></p>
+
+    <h4>Child</h4>
+    <p>div></p>
+    <p>p> hello (i,m a child)</p>
+    <p>/div></p>
+    <h4>Sibling elements</h4>
+    <p>div></p>
+    <p>p> hello (i,m a sibling)</p>
+    <p>p> hello (i,m a sibling)</p>
+    <p>/div></p>
+    <h3>Why do we learn DOM?</h3>
+    <p>The (DOM) is bridge b/w HTML & JavaScript without the (DOM), javascript can't access or manipulate webspage
+        content dynamically.</p>
+    <h2>Advantages of using DOM</h2>
+    <ul>
+        <li>Dynamic content: (DOM) allows developers to create dynamic and interactive web pages by manipulating the
+            structure, style, and content of a webpage in real-time.</li>
+        <li>Cross-platform compatibility: (DOM) is a standard API that is supported by all modern web browsers, making
+            it a reliable choice for web development.</li>
+        <li>Event handling: (DOM) provides a way to handle user interactions and events, such as clicks, mouse
+            movements, and keyboard input, allowing developers to create responsive and engaging user interfaces.</li>
+        <li>Access to elements: (DOM) allows developers to access and manipulate individual elements on a webpage,
+            making it easier to update content, change styles, and create dynamic effects.</li>
+        <li>Integration with other technologies: (DOM) can be used in conjunction with other web technologies, such as
+            CSS and AJAX, to create rich and interactive web applications.</li>
+    </ul>
+    <h2>Disadvantages of not using DOM</h2>
+    <ul>
+        <li>Static content: Without (DOM), web pages would be static and unable to respond to user interactions or
+            update content dynamically.</li>
+        <li>Limited functionality: Without (DOM), developers would have limited access to the structure and content of a
+            webpage, making it difficult to create complex and interactive web applications.</li>
+        <li>Incompatibility: Without (DOM), developers would have to rely on browser-specific APIs, which could lead to
+            compatibility issues across different browsers and platforms.</li>
+        <li>Lack of event handling: Without (DOM), developers would not be able to handle user interactions and events,
+            resulting in a less engaging user experience.</li>
+        <li>Difficulty in integration: Without (DOM), it would be challenging to integrate other web technologies, such
+            as CSS and AJAX, into web applications, limiting their functionality and interactivity.</li>
+    </ul>
+    <h2>Difference: With DOM vs Without DOM</h2>
+    <table border="1">
+        <tr>
+            <th>With DOM</th>
+            <th>Without DOM</th>
+        </tr>
+        <tr>
+            <td>Allows dynamic content and interactivity.</td>
+            <td>Web pages are static and cannot respond to user interactions.</td>
+        </tr>
+        <tr>
+            <td>Provides access to elements and structure of a webpage.</td>
+            <td>Limited access to webpage structure and content.</td>
+        </tr>
+        <tr>
+            <td>Supports event handling for user interactions.</td>
+            <td>No event handling capabilities, resulting in a less engaging user experience.</td>
+        </tr>
+        <tr>
+            <td>Cross-platform compatibility with all modern browsers.</td>
+            <td>Reliance on browser-specific APIs, leading to compatibility issues.</td>
+        </tr>
+        <tr>
+            <td>Integration with other web technologies like CSS and AJAX.</td>
+            <td>Difficult to integrate other web technologies, limiting functionality.</td>
+        </tr>
+    </table>
+    <h2>Real-world Example</h2>
+    <p>With DOM: A news website that updates its content in real-time, allowing users to see the latest news without
+        refreshing the page.</p>
+    <h3>What is the difference between querySelector() and
+        querySelectorAll()?</h3>
+    <h2>Explanation</h2>
+    <p>querySelector() returns the first element that matches a specified CSS selector, while querySelectorAll() returns
+        a static NodeList of all elements that match the specified CSS selector.</p>
+    <h2>Coding examples</h2>
+    <p>Using querySelector():</p>
+    <pre>
+const firstParagraph = document.querySelector('p');
+console.log(firstParagraph.textContent);
+</pre>
+    <p>Using querySelectorAll():</p>
+    <pre>
+const allParagraphs = document.querySelectorAll('p');
+allParagraphs.forEach(paragraph => {
+    console.log(paragraph.textContent);
+});
+</pre>
+    <h2>One real-life example</h2>
+    <p>Using querySelector(): Selecting the first item in a list of products on an e-commerce website to display its
+        details.</p>
+    <p>Using querySelectorAll(): Selecting all items in a list of products on an e-commerce website to display their
+        names and prices.</p>
+
+    <h3>Write the difference between the following DOM
+        methods.</h3>
+    <h2>Definition</h2>
+    <p>getElementById() returns a single element object that matches the specified ID, while getElementsByClassName()
+        returns a live HTMLCollection of all elements that match the specified class name, and getElementByTagName()
+        returns a live HTMLCollection of all elements that match the specified tag name.</p>
+    <h2>Coding examples</h2>
+    <p>Using getElementById():</p>
+    <pre>
+const header = document.getElementById('header');
+console.log(header.textContent);
+</pre>
+    <p>Using getElementsByClassName():</p>
+    <pre>
+const items = document.getElementsByClassName('item');
+Array.from(items).forEach(item => {
+    console.log(item.textContent);
+});
+</pre>
+    <p>Using getElementsByTagName()</p>
+    <pre>
+const paragraphs = document.getElementsByTagName('p');
+Array.from(paragraphs).forEach(paragraph => {
+    console.log(paragraph.textContent);
+});
+</pre>
+    <h2>One real-life example</h2>
+    <p>Using getElementById(): Selecting a specific section of a webpage, such as a header or footer, to update its
+        content.</p>
+    <p>Using getElementsByClassName(): Selecting all elements with a specific class, such as
+        buttons, to apply a common style or behavior.</p>
+    <p>Using getElementsByTagName(): Selecting all paragraphs on a webpage to change their font
+        size or color.</p>
+    <h3>Write the difference between the following DOM
+        properties. innerHTML
+        innerText
+        textContent
+        Append
+        Append Child</h3>
+    <h2>Definition</h2>
+    <p>innerHTML is a property that allows you to get or set the HTML content of an element, while innerText is a
+        property that returns the visible text content of an element, and textContent is a property that returns the
+        text content of an element, including hidden text. append() is a method that allows you to add one or more
+        elements or text nodes to the end of a parent element, while appendChild() is a method that allows you to add
+        a single child node to the end of a parent element.</p>
+    <h2>Coding examples</h2>
+    <p>Using innerHTML:</p>
+    <pre>
+const container = document.getElementById('container');
+container.innerHTML = '<p>New content added using innerHTML</p>
+</pre>
+    <p>Using innerText:</p>
+    <pre>
+const element = document.getElementById('element');
+console.log(element.innerText);
+</pre>
+    <p>Using textContent:</p>
+    <pre>
+const element = document.getElementById('element');
+console.log(element.textContent);
+</pre>
+    <p>Using append():</p>
+    <pre>
+const parent = document.getElementById('parent');
+const newElement = document.createElement('p');
+newElement.textContent = 'New element added using append()';    
+parent.append(newElement);
+</pre>
+    <p>Using appendChild():</p>
+    <pre>
+const parent = document.getElementById('parent');
+const newElement = document.createElement('p');
+newElement.textContent = 'New element added using appendChild()';
+parent.appendChild(newElement);
+</pre>
+    <h2>One real-life example</h2>
+    <p>Using innerHTML: Updating the content of a news article on a news website.</p>
+    <p>Using innerText: Displaying the visible text content of a user comment on a social media platform.</p>
+    <p>Using textContent: Retrieving the text content of a hidden element, such as a tooltip, for accessibility
+        purposes.</p>
+    <p>Using append(): Adding new items to a shopping cart on an e-commerce website.</p>
+    <p>Using appendChild(): Adding new comments to a blog post or forum thread.</p>
+    <a href="./part-2.html" target="_blank">
+        <h2>
+            <center> ☞ Click For Part 2 </center>
+        </h2>
+    </a>
+    <a href="./part-3.html" target="_blank">
+        <h2>
+            <center> ☞ Click For Part 3 </center>
+        </h2>
+    </a>
+
+</body>
+
+</html>

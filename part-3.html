@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Part 3</title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+    }
+
+    h1 {
+        color: #333;
+    }
+
+    p {
+        font-size: 18px;
+        color: #555;
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: #007BFF;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #0056b3;
+    }
+</style>
+
+<body>
+    <h1>Q 1</h1>
+    <p id="text">This is the original paragraph text.</p>
+    <button onclick="changeText()">Click Me</button>
+    <script>
+        function changeText() {
+            document.getElementById("text").innerText = "The paragraph text has been changed!";
+        }
+    </script>
+
+
+    <h1>Q 2</h1>
+
+    <h2>My List</h2>
+
+    <ul id="myList">
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+
+    <button onclick="addItem()">Add Item</button>
+
+    <script>
+        function addItem() {
+
+            // naya li element create
+            let li = document.createElement("li");
+
+            // text add karna
+            li.innerText = "New Item";
+
+            // list select karna
+            let list = document.getElementById("myList");
+
+            // list ke end main add karna
+            list.appendChild(li);
+        }
+    </script>
+
+
+    <h1>Q 3</h1>
+    <h2>My List</h2>
+
+    <ul id="myLists">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+    </ul>
+
+    <button onclick="removeItem()">Remove Last Item</button>
+
+    <script>
+        function removeItem() {
+            let list = document.getElementById("myLists");
+            let lastItem = list.lastElementChild;
+
+            if (lastItem) {
+                list.removeChild(lastItem);
+            }
+        }
+    </script>
+
+    <h1>Q 4</h1>
+    <h1 id="oldHeading">Welcome to My Website</h1>
+
+    <button onclick="changeHeading()">Change Heading</button>
+
+    <script>
+        function changeHeading() {
+
+            let newHeading = document.createElement("h1");
+            newHeading.innerText = "Thanks for click the button!";
+
+            let parent = document.body;
+            let oldHeading = document.getElementById("oldHeading");
+
+            parent.replaceChild(newHeading, oldHeading);
+        }
+    </script>
+
+    <a href="./part-1.html" target="_blank">
+        <h2>
+            <center> ☞ Click For Part 1 </center>
+        </h2>
+    </a>
+    <a href="./part-2.html" target="_blank">
+        <h2>
+            <center> ☞ Click For Part 2 </center>
+        </h2>
+    </a>
+</body>
+
+</html>
